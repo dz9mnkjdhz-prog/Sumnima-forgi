@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Tiny Request 🥺</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffe5ef, #fff);
+            display: grid;
+            place-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .card, .page {
+            width: min(90%, 520px);
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: 24px;
+            padding: 40px 28px;
+            box-shadow: 0 10px 25px rgba(255, 105, 180, 0.25);
+            text-align: center;
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .page {
+            display: none;
+        }
+
+        .page:target {
+            display: block;
+        }
+
+        body:has(.page:target) #home {
+            display: none;
+        }
+
+        h1 {
+            color: #ff4d88;
+            font-size: 32px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        p {
+            color: #333;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        b {
+            color: #ff4d88;
+            font-weight: 600;
+        }
+
+        a {
+            display: inline-block;
+            margin: 8px;
+            padding: 14px 24px;
+            border-radius: 999px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .yes {
+            background: #ff6ea8;
+            color: #fff;
+            border: 2px solid #ff6ea8;
+        }
+
+        .yes:hover {
+            background: #ff5596;
+            box-shadow: 0 5px 15px rgba(255, 110, 168, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .no {
+            background: #fff;
+            border: 2px solid #ffc5da;
+            color: #ff4d88;
+        }
+
+        .no:hover {
+            background: #fffbfd;
+            border-color: #ff6ea8;
+            box-shadow: 0 5px 15px rgba(255, 192, 203, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .emoji {
+            font-size: 48px;
+            display: block;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div id="home" class="card">
+        <span class="emoji">🥺</span>
+        <h1>One Tiny Request...</h1>
+        <p>
+            Hey...<br><br>
+            I know I annoyed you.<br>
+            I'm really sorry.<br><br>
+            No excuses. No long speeches.<br><br>
+            <b>Would you forgive me? 🤍</b>
+        </p>
+        <a class="yes" href="#yes">💖 Yes</a>
+        <a class="no" href="#no">🌸 Not This Time</a>
+    </div>
+
+    <div id="yes" class="page">
+        <span class="emoji">🥹</span>
+        <h1>Thank You</h1>
+        <p>
+            Thank you... 🤍<br><br>
+            It truly means a lot to me.<br><br>
+            Thank you, pretty lady. 🌸<br><br>
+            You just made my day.<br><br>
+            I'll keep trying to deserve that forgiveness. 🤍
+        </p>
+        <a class="yes" href="#">🏠 Home</a>
+    </div>
+
+    <div id="no" class="page">
+        <span class="emoji">🌸</span>
+        <h1>It's Okay</h1>
+        <p>
+            It's okay.<br><br>
+            It was my fault.<br><br>
+            I shouldn't have annoyed you.<br><br>
+            No worries, pretty ma'am. 🤍<br><br>
+            I completely understand and I'll respect your decision.<br><br>
+            Take care. 🌸
+        </p>
+        <a class="no" href="#">🏠 Home</a>
+    </div>
+</body>
+</html>
